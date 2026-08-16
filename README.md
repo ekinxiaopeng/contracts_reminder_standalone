@@ -1,0 +1,2 @@
+# contracts_reminder_standalone
+一个单机版的合同到期提醒小工具，通过检测表格文件里记录的合同有效期，按级别提醒下你。
